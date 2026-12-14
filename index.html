@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика за поверителност — Matchly</title>
+  <style>
+    :root {
+      --bg: #14111d;
+      --card: #211b30;
+      --text: #f3effa;
+      --muted: #b8afd0;
+      --accent: #9b51e0;
+      --border: #362c4d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 28px;
+      color: #ffffff;
+    }
+    .brand { color: var(--accent); font-style: italic; }
+    h2 {
+      margin-top: 26px;
+      font-size: 20px;
+      color: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { color: var(--muted); font-size: 15.5px; }
+    ul { padding-left: 20px; }
+    a { color: #c79bff; }
+    .meta { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
+    .box {
+      background: #171322;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Политика за поверителност — <span class="brand">matchly</span></h1>
+    <div class="meta">Последна актуализация: декември 2026 г. • Контакт: <a href="mailto:matchly.bg@gmail.com">matchly.bg@gmail.com</a></div>
+
+    <p>
+      Настоящата политика за поверителност описва как мобилното приложение <strong>Matchly</strong> събира, използва, съхранява и защитава личните данни на своите потребители. Използвайки приложението, вие се съгласявате с описаните правила.
+    </p>
+
+    <h2>1. Какви данни събираме</h2>
+    <ul>
+      <li><strong>Данни за акаунта и профила:</strong> имейл адрес, парола (съхранявана криптирана), име, дата на раждане/възраст, пол, предпочитания за срещи, област/местоположение, височина, работа, интереси, настроение и отговори на въпроси в профила.</li>
+      <li><strong>Снимки:</strong> снимките, които качвате в профила си, се съхраняват чрез облачната услуга <strong>Cloudinary</strong>.</li>
+      <li><strong>Съобщения и активности:</strong> чатове между съвпадения, харесвания, блокирани потребители и действия в приложението, съхранявани в база данни <strong>MongoDB</strong>.</li>
+      <li><strong>Технически данни и известия:</strong> токени за push известия чрез <strong>Firebase Cloud Messaging</strong> и данни, нужни за сигурност и работа на сървъра.</li>
+    </ul>
+
+    <h2>2. Как използваме данните</h2>
+    <ul>
+      <li>За създаване и поддържане на вашия профил и вход в приложението.</li>
+      <li>За показване на подходящи профили според зададените възрастови и други предпочитания.</li>
+      <li>За осъществяване на чатове и изпращане на известия за нови съобщения.</li>
+      <li>За възстановяване на забравена парола чрез еднократен код по имейл (чрез услугата <strong>Brevo</strong>).</li>
+      <li>За предотвратяване на злоупотреби, спам и блокиране на неправомерни профили.</li>
+    </ul>
+
+    <h2>3. Споделяне на данни с трети страни</h2>
+    <p>
+      Не продаваме вашите лични данни. Използваме доверени доставчици на инфраструктура единствено за функционирането на приложението: <strong>MongoDB Atlas</strong> (база данни), <strong>Cloudinary</strong> (хостинг на снимки), <strong>Firebase</strong> (push известия), <strong>Brevo</strong> (имейл кодове за възстановяване) и <strong>Render</strong> (хостинг на бекенд сървъра).
+    </p>
+
+    <h2>4. Възрастово ограничение</h2>
+    <p>
+      Приложението <strong>Matchly</strong> е предназначено само за лица, навършили <strong>18 години</strong>. Не събираме съзнателно данни от лица под 18-годишна възраст.
+    </p>
+
+    <h2 id="delete-account">5. Изтриване на акаунт и данни</h2>
+    <div class="box">
+      <p>
+        Можете да изтриете своя акаунт и свързаните с него данни директно от приложението: отворете <strong>Профил</strong> &rarr; изберете <strong>Изтриване на акаунт</strong> и потвърдете действието. Това премахва профила, снимките от базата и съобщенията ви.
+      </p>
+      <p>
+        При нужда можете да поискате изтриване на акаунта и на имейл <a href="mailto:matchly.bg@gmail.com">matchly.bg@gmail.com</a> от регистрирания си имейл адрес. Заявките се обработват в разумни срокове.
+      </p>
+    </div>
+
+    <h2>6. Промени в политиката</h2>
+    <p>
+      Можем да актуализираме тази страница при промени в приложението или законовите изисквания. Актуалната версия винаги е достъпна на този адрес.
+    </p>
+  </div>
+</body>
+</html>
